@@ -35,6 +35,12 @@
     "android": {
       "package": "com.holuwatosyine.boltexponativewind",
       "googleServicesFile": "./google-services.json"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a0011ec1-9ea6-4bc6-a6aa-f0ef6af8acb9"
+      }
     }
   }
 }
